@@ -37,4 +37,4 @@ Etapa 3: Polimento (Semana 5)
 
 Etapa 4: Testes e Entrega Final (Semana 6)
 
-Requisitos técnicos 4.1 Exemplo de dependências (requirements.txt) pygame==2.5.2 numpy==1.26.0 # Opcional para cálculos de matrizes# Projeto-jogo
+Requisitos técnicos 4.1 versão da Unity: 2021.3
