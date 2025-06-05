@@ -15,7 +15,7 @@ Silent Redemption é um jogo de terror que será feito em pixel onde uma persona
 
 2.1 Funcionalidades Principais Motor do Jogo:
 
-Movimentação (esquerda, direita, rotação, queda rápida). Detecção de colisões . Sistema de pontuação e aumento de dificuldade por nível.
+Movimentação (esquerda, direita, pulo). Detecção de colisões . Sistema de pontuação e aumento de dificuldade por nível.
 
 Interface Gráfica:
 
