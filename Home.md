@@ -4,18 +4,18 @@ Visão Geral
 
 Tecnologia Utilizada : Unity
 
-Descrição: um jogo em pixel de terror, cujo personagem principal encara os seus pecados à procura de perdão e acessíveis.
+Descrição: um jogo em pixel de terror, cujo personagem principal encara os seus pecados à procura de perdão e aceitação. 
 
 Objetivo: criar um jogo de terror em pixel com níveis, objetivos e quebra-cabeças. Nome do jogo: Redenção Silenciosa
 
 Descrição prévia do Projeto
 O que é Silent redemption?
 
-Silent Redemption é um jogo de terror que será feito em pixel onde uma personagem principal chamada Miriam a procura de perdão enfrenta vários monstros malignos em cada nível.
+Silent Redemption é um jogo de terror que será feito em pixel onde a historia se passa entorno da personagem principal chamada Miriam  que luta a procura de perdão enfrentando vários monstros malignos em cada nível em uma mansão abandonada .
 
 2.1 Funcionalidades Principais Motor do Jogo:
 
-Movimentação (esquerda, direita, pulo). Detecção de colisões . Sistema de pontuação e aumento de dificuldade por nível.
+Movimentação (esquerda, direita, pulo ) da personagem . Detecção de colisões . Sistema de pontuação e aumento de dificuldade por avanço.
 
 Interface Gráfica:
 
@@ -31,7 +31,7 @@ Etapas de Entrega (Cronograma Detalhado) Etapa 1:
  Protótipo Básico (Semana 1-2) escolha da tecnologia que será utilizada para a criação do jogo. organização de ideias sobre o personagem e história do jogo.
 Etapa 2: 
  Lógica do Jogo (Semana 3-4) 
-Primeiros sprite do jogo personagem e cenário. E ideias e criação da interface gráfica de pausa/game over, sprit dos Boss. primeiras ideias já definidas sobre as Mecânicas do jogo e início da documentação do projeto.
+Primeiros sprite da  personagem sprite de ataque da personagem e do Boss e cenário . Ideias de  criação da interface gráfica de pausa/game over, sprite dos Boss. primeiras ideias já definidas sobre as Mecânicas do jogo e início da documentação do projeto.
 
 Etapa 3: Polimento (Semana 5)
 
