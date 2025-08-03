@@ -29,12 +29,23 @@ Efeitos sonoros
 
 Etapas de Entrega (Cronograma Detalhado) Etapa 1:
  Protótipo Básico (Semana 1-2) escolha da tecnologia que será utilizada para a criação do jogo. organização de ideias sobre o personagem e história do jogo.
+
+
+
+
+
 Etapa 2: 
- Lógica do Jogo (Semana 3-4) 
-Primeiros sprite da  personagem sprite de ataque da personagem e do Boss e cenário . Ideias de  criação da interface gráfica de pausa/game over, sprite dos Boss. primeiras ideias já definidas sobre as Mecânicas do jogo e início da documentação do projeto.
+Lógica do Jogo (Semana 3-4) 
+Primeiros sprite da  personagem ideias sprite de ataque da personagem e do Boss e cenário . Ideias de  criação da interface gráfica de pausa/game over, sprite dos Boss. primeiras ideias já definidas sobre as Mecânicas do jogo e início da documentação do projeto. 
+
+Troca da unity pelo pygame, inicio de estudo sobre pygame, primeiras movimentaçoes ja feitas no pygame e implementação de alguns sprites .
+criação de mais alguns sprits do cenario.
 
 Etapa 3: Polimento (Semana 5)
 
+
+
+
 Etapa 4: Testes e Entrega Final (Semana 6)
 
-Requisitos técnicos 4.1 versão da Unity: 2021.3
+Requisitos técnicos 4.1 versão pygame==2.6.0
