@@ -15,7 +15,7 @@ Silent Redemption é um jogo de terror que será feito em pixel onde a historia 
 
 2.1 Funcionalidades Principais Motor do Jogo:
 
-Movimentação (esquerda, direita, pulo ) da personagem . Detecção de colisões . Sistema de pontuação e aumento de dificuldade por avanço.
+Movimentação (esquerda, direita, pulo ) da personagem . Detecção de colisões . Aumento de dificuldade por avanço.
 
 Interface Gráfica:
 
@@ -42,6 +42,7 @@ Troca da unity pelo pygame, inicio de estudo sobre pygame, primeiras movimentaç
 criação de mais alguns sprits do cenario.
 
 Etapa 3: Polimento (Semana 5)
+implementação do ataque da personagem , e tambem a implementação dos inimigos mas ainda em ajustes tecnicos assim como barra de vida
 
 
 
