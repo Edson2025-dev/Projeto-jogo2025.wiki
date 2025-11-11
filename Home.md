@@ -2,7 +2,7 @@
 Visão Geral
 #  Documentação do jogo:
 
-Tecnologia Utilizada : Unity
+Tecnologia Utilizada : pygame
 
 Descrição: um jogo em pixel de terror, cujo personagem principal encara os seus pecados à procura de perdão e aceitação. 
 
