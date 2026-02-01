@@ -42,11 +42,14 @@ Troca da unity pelo pygame, inicio de estudo sobre pygame, primeiras movimentaç
 criação de mais alguns sprits do cenario.
 
 Etapa 3: Polimento (Semana 5)
-implementação do ataque da personagem , e tambem a implementação dos inimigos mas ainda em ajustes tecnicos assim como barra de vida
+implementação do ataque da personagem , e tambem a implementação dos inimigos mas ainda em ajustes tecnicos assim como barra de vida, 
+alguns dias depois foi feito a movimentação dos inimigos e foi feito a tela de Vitoria
 
 
 
 
 Etapa 4: Testes e Entrega Final (Semana 6)
+implementação do chefão , implementação de seu ataque e movimentação assim como tambem sua vida ,
+efeitos sonoros , e implementação da tela de vitoria e tela de game over funcionando
 
 Requisitos técnicos 4.1 versão pygame==2.6.0
